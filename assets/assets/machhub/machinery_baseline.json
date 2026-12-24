@@ -1,0 +1,1982 @@
+{
+  "count": 285,
+  "items": [
+    {
+      "key": "accommodation-ladder",
+      "name": "Accommodation Ladder",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "air-circuit-breaker-acb",
+      "name": "Air Circuit Breaker (ACB)",
+      "abbreviation": "ACB",
+      "aliases": [
+        "ACB"
+      ]
+    },
+    {
+      "key": "air-compressor",
+      "name": "Air Compressor",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "air-conditioning-system-a-c",
+      "name": "Air Conditioning System (A/C)",
+      "abbreviation": "A/C",
+      "aliases": [
+        "A/C",
+        "AC",
+        "air conditioning",
+        "aircon",
+        "air con"
+      ]
+    },
+    {
+      "key": "air-cooler-cleaning-pump",
+      "name": "Air Cooler Cleaning Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "air-ejector-condenser",
+      "name": "Air Ejector Condenser",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "air-handling-unit-ahu",
+      "name": "Air Handling Unit (AHU)",
+      "abbreviation": "AHU",
+      "aliases": [
+        "AHU"
+      ]
+    },
+    {
+      "key": "air-receiver",
+      "name": "Air Receiver",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "anchor-windlass",
+      "name": "Anchor Windlass",
+      "abbreviation": "",
+      "aliases": [
+        "windlass",
+        "anchor"
+      ]
+    },
+    {
+      "key": "anemometer",
+      "name": "Anemometer",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "anti-heeling-system",
+      "name": "Anti-Heeling System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "arc-welding-machine",
+      "name": "Arc Welding Machine",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "atmospheric-condenser",
+      "name": "Atmospheric Condenser",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "automatic-identification-system-ais",
+      "name": "Automatic Identification System (AIS)",
+      "abbreviation": "AIS",
+      "aliases": [
+        "AIS"
+      ]
+    },
+    {
+      "key": "automatic-telephone-exchange",
+      "name": "Automatic Telephone Exchange",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "automatic-unloading-system-vacuum-pump",
+      "name": "Automatic Unloading System Vacuum Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "automatic-voltage-regulator-avr",
+      "name": "Automatic Voltage Regulator (AVR)",
+      "abbreviation": "AVR",
+      "aliases": [
+        "AVR"
+      ]
+    },
+    {
+      "key": "autopilot",
+      "name": "Autopilot",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "auxiliary-boiler",
+      "name": "Auxiliary Boiler",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "auxiliary-boiler-feed-water-pump",
+      "name": "Auxiliary Boiler Feed Water Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "auxiliary-engine-ae",
+      "name": "Auxiliary Engine (AE)",
+      "abbreviation": "AE",
+      "aliases": [
+        "AE",
+        "diesel generator",
+        "DG",
+        "aux engine"
+      ]
+    },
+    {
+      "key": "auxiliary-engine-fuel-oil-automatic-filter-ae-fo-auto-filter",
+      "name": "Auxiliary Engine Fuel Oil Automatic Filter (AE FO Auto Filter)",
+      "abbreviation": "AE FO Auto Filter",
+      "aliases": [
+        "AE FO Auto Filter"
+      ]
+    },
+    {
+      "key": "auxiliary-engine-jacket-water-heater-pump",
+      "name": "Auxiliary Engine Jacket Water Heater Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "auxiliary-engine-lubricating-oil-automatic-backwashing-filter-ae-lo-auto-filter",
+      "name": "Auxiliary Engine Lubricating Oil Automatic Backwashing Filter (AE LO Auto Filter)",
+      "abbreviation": "AE LO Auto Filter",
+      "aliases": [
+        "AE LO Auto Filter"
+      ]
+    },
+    {
+      "key": "auxiliary-engine-lubricating-oil-priming-pump-ae-lo-priming-pump",
+      "name": "Auxiliary Engine Lubricating Oil Priming Pump (AE LO Priming Pump)",
+      "abbreviation": "AE LO Priming Pump",
+      "aliases": [
+        "AE LO Priming Pump"
+      ]
+    },
+    {
+      "key": "azimuth-thruster",
+      "name": "Azimuth Thruster",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "ballast-eductor",
+      "name": "Ballast Eductor",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "ballast-pipes-valves-and-fittings",
+      "name": "Ballast Pipes, Valves and Fittings",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "ballast-pump",
+      "name": "Ballast Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "ballast-tank-level-gauging-system",
+      "name": "Ballast Tank Level Gauging System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "ballast-water-treatment-system-bwts",
+      "name": "Ballast Water Treatment System (BWTS)",
+      "abbreviation": "BWTS",
+      "aliases": [
+        "BWTS"
+      ]
+    },
+    {
+      "key": "barometer",
+      "name": "Barometer",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "battery",
+      "name": "Battery",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "battery-charger",
+      "name": "Battery Charger",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "bilge-pump",
+      "name": "Bilge Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "bilge-fire-and-general-service-pump-bilge-fire-and-gs-pump",
+      "name": "Bilge, Fire and General Service Pump (Bilge, Fire & GS Pump)",
+      "abbreviation": "Bilge, Fire & GS Pump",
+      "aliases": [
+        "Bilge, Fire & GS Pump"
+      ]
+    },
+    {
+      "key": "bilge-fire-and-general-service-piping-system",
+      "name": "Bilge, Fire and General Service Piping System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "boil-off-gas-compressor-bog-compressor",
+      "name": "Boil-Off Gas Compressor (BOG Compressor)",
+      "abbreviation": "BOG Compressor",
+      "aliases": [
+        "BOG Compressor"
+      ]
+    },
+    {
+      "key": "bow-thruster",
+      "name": "Bow Thruster",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "breathing-apparatus-compressor-ba-compressor",
+      "name": "Breathing Apparatus Compressor (BA Compressor)",
+      "abbreviation": "BA Compressor",
+      "aliases": [
+        "BA Compressor"
+      ]
+    },
+    {
+      "key": "bridge-control-console",
+      "name": "Bridge Control Console",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "bridge-navigational-watch-alarm-system-bnwas",
+      "name": "Bridge Navigational Watch Alarm System (BNWAS)",
+      "abbreviation": "BNWAS",
+      "aliases": [
+        "BNWAS"
+      ]
+    },
+    {
+      "key": "bucket-elevator",
+      "name": "Bucket Elevator",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "cargo-and-ballast-interface-unit",
+      "name": "Cargo and Ballast Interface Unit",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "cargo-control-console-ccc",
+      "name": "Cargo Control Console (CCC)",
+      "abbreviation": "CCC",
+      "aliases": [
+        "CCC"
+      ]
+    },
+    {
+      "key": "cargo-conveyor-system",
+      "name": "Cargo Conveyor System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "cargo-crane",
+      "name": "Cargo Crane",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "cargo-emergency-shutdown-system-esd",
+      "name": "Cargo Emergency Shutdown System (ESD)",
+      "abbreviation": "ESD",
+      "aliases": [
+        "ESD"
+      ]
+    },
+    {
+      "key": "cargo-gas-compressor",
+      "name": "Cargo Gas Compressor",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "cargo-gas-heater",
+      "name": "Cargo Gas Heater",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "cargo-gas-vaporizer",
+      "name": "Cargo Gas Vaporizer",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "cargo-grab",
+      "name": "Cargo Grab",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "cargo-hold-ventilation-system",
+      "name": "Cargo Hold Ventilation System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "cargo-monitoring-system",
+      "name": "Cargo Monitoring System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "cargo-oil-pump-cop",
+      "name": "Cargo Oil Pump (COP)",
+      "abbreviation": "COP",
+      "aliases": [
+        "COP"
+      ]
+    },
+    {
+      "key": "cargo-oil-pump-air-separator-cop-air-separator",
+      "name": "Cargo Oil Pump Air Separator (COP Air Separator)",
+      "abbreviation": "COP Air Separator",
+      "aliases": [
+        "COP Air Separator"
+      ]
+    },
+    {
+      "key": "cargo-oil-pump-turbine-copt",
+      "name": "Cargo Oil Pump Turbine (COPT)",
+      "abbreviation": "COPT",
+      "aliases": [
+        "COPT"
+      ]
+    },
+    {
+      "key": "cargo-oil-pump-turbine-vacuum-condenser-copt-vacuum-condenser",
+      "name": "Cargo Oil Pump Turbine Vacuum Condenser (COPT Vacuum Condenser)",
+      "abbreviation": "COPT Vacuum Condenser",
+      "aliases": [
+        "COPT Vacuum Condenser"
+      ]
+    },
+    {
+      "key": "cargo-oil-stripping-pump",
+      "name": "Cargo Oil Stripping Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "cargo-pipes-valves-and-fittings",
+      "name": "Cargo Pipes, Valves and Fittings",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "cargo-pump",
+      "name": "Cargo Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "cargo-refrigeration-compressor",
+      "name": "Cargo Refrigeration Compressor",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "cargo-reliquefaction-plant",
+      "name": "Cargo Reliquefaction Plant",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "cargo-spray-pump",
+      "name": "Cargo Spray Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "cargo-stripping-eductor",
+      "name": "Cargo Stripping Eductor",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "cargo-tank-high-level-and-overfill-alarm-system",
+      "name": "Cargo Tank High Level and Overfill Alarm System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "cargo-tank-level-gauging-system",
+      "name": "Cargo Tank Level Gauging System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "circuit-breaker",
+      "name": "Circuit Breaker",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "clean-drain-tank-oil-content-monitor-ocm",
+      "name": "Clean Drain Tank Oil Content Monitor (OCM)",
+      "abbreviation": "OCM",
+      "aliases": [
+        "OCM"
+      ]
+    },
+    {
+      "key": "clean-drain-tank-pump",
+      "name": "Clean Drain Tank Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "clear-view-screen",
+      "name": "Clear View Screen",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "communal-aerial-system",
+      "name": "Communal Aerial System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "composite-boiler",
+      "name": "Composite Boiler",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "composite-boiler-feed-water-pump",
+      "name": "Composite Boiler Feed Water Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "condensate-observation-tank",
+      "name": "Condensate Observation Tank",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "condensate-water-pump",
+      "name": "Condensate Water Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "container-lashing-system",
+      "name": "Container Lashing System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "control-air-compressor",
+      "name": "Control Air Compressor",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "control-air-refrigerated-dryer",
+      "name": "Control Air Refrigerated Dryer",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "controllable-pitch-propeller-system-cpp",
+      "name": "Controllable Pitch Propeller System (CPP)",
+      "abbreviation": "CPP",
+      "aliases": [
+        "CPP"
+      ]
+    },
+    {
+      "key": "course-recorder",
+      "name": "Course Recorder",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "crude-oil-washing-system-cow",
+      "name": "Crude Oil Washing System (COW)",
+      "abbreviation": "COW",
+      "aliases": [
+        "COW"
+      ]
+    },
+    {
+      "key": "cylinder-lubricating-oil-line-filter",
+      "name": "Cylinder Lubricating Oil Line Filter",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "cylinder-oil-transfer-pump",
+      "name": "Cylinder Oil Transfer Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "deck-water-seal",
+      "name": "Deck Water Seal",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "deepwell-cargo-pump",
+      "name": "Deepwell Cargo Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "diesel-oil-transfer-pump-do-transfer-pump",
+      "name": "Diesel Oil Transfer Pump (DO Transfer Pump)",
+      "abbreviation": "DO Transfer Pump",
+      "aliases": [
+        "DO Transfer Pump"
+      ]
+    },
+    {
+      "key": "differential-global-positioning-system-dgps",
+      "name": "Differential Global Positioning System (DGPS)",
+      "abbreviation": "DGPS",
+      "aliases": [
+        "DGPS"
+      ]
+    },
+    {
+      "key": "distribution-board-db",
+      "name": "Distribution Board (DB)",
+      "abbreviation": "DB",
+      "aliases": [
+        "DB"
+      ]
+    },
+    {
+      "key": "doppler-sonar",
+      "name": "Doppler Sonar",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "drilling-machine",
+      "name": "Drilling Machine",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "drinking-water-system",
+      "name": "Drinking Water System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "dual-fuel-engine-df-engine",
+      "name": "Dual Fuel Engine (DF Engine)",
+      "abbreviation": "DF Engine",
+      "aliases": [
+        "DF Engine"
+      ]
+    },
+    {
+      "key": "duct-fan",
+      "name": "Duct Fan",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "echo-sounder",
+      "name": "Echo Sounder",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "electric-clock-system",
+      "name": "Electric Clock System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "electric-motor",
+      "name": "Electric Motor",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "electronic-chart-display-and-information-system-ecdis",
+      "name": "Electronic Chart Display and Information System (ECDIS)",
+      "abbreviation": "ECDIS",
+      "aliases": [
+        "ECDIS"
+      ]
+    },
+    {
+      "key": "emergency-air-compressor",
+      "name": "Emergency Air Compressor",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "emergency-diesel-generator-edg",
+      "name": "Emergency Diesel Generator (EDG)",
+      "abbreviation": "EDG",
+      "aliases": [
+        "EDG",
+        "emergency generator"
+      ]
+    },
+    {
+      "key": "emergency-escape-breathing-device-eebd",
+      "name": "Emergency Escape Breathing Device (EEBD)",
+      "abbreviation": "EEBD",
+      "aliases": [
+        "EEBD"
+      ]
+    },
+    {
+      "key": "emergency-fire-pump",
+      "name": "Emergency Fire Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "emergency-position-indicating-radio-beacon-epirb",
+      "name": "Emergency Position Indicating Radio Beacon (EPIRB)",
+      "abbreviation": "EPIRB",
+      "aliases": [
+        "EPIRB"
+      ]
+    },
+    {
+      "key": "emergency-shower-and-eye-wash-system",
+      "name": "Emergency Shower and Eye Wash System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "emergency-switchboard-esb",
+      "name": "Emergency Switchboard (ESB)",
+      "abbreviation": "ESB",
+      "aliases": [
+        "ESB"
+      ]
+    },
+    {
+      "key": "emergency-towing-system",
+      "name": "Emergency Towing System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "engine-control-console-ecc",
+      "name": "Engine Control Console (ECC)",
+      "abbreviation": "ECC",
+      "aliases": [
+        "ECC"
+      ]
+    },
+    {
+      "key": "engine-room-alarm-and-monitoring-system-ams",
+      "name": "Engine Room Alarm and Monitoring System (AMS)",
+      "abbreviation": "AMS",
+      "aliases": [
+        "AMS"
+      ]
+    },
+    {
+      "key": "engine-room-crane",
+      "name": "Engine Room Crane",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "exhaust-fan",
+      "name": "Exhaust Fan",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "exhaust-gas-cleaning-system-egcs",
+      "name": "Exhaust Gas Cleaning System (EGCS)",
+      "abbreviation": "EGCS",
+      "aliases": [
+        "EGCS",
+        "scrubber",
+        "EGCS / Scrubber"
+      ]
+    },
+    {
+      "key": "exhaust-gas-economizer-ege",
+      "name": "Exhaust Gas Economizer (EGE)",
+      "abbreviation": "EGE",
+      "aliases": [
+        "EGE"
+      ]
+    },
+    {
+      "key": "exhaust-gas-recirculation-system-egr",
+      "name": "Exhaust Gas Recirculation System (EGR)",
+      "abbreviation": "EGR",
+      "aliases": [
+        "EGR"
+      ]
+    },
+    {
+      "key": "fan-coil-unit-fcu",
+      "name": "Fan Coil Unit (FCU)",
+      "abbreviation": "FCU",
+      "aliases": [
+        "FCU"
+      ]
+    },
+    {
+      "key": "feed-water-and-condensate-piping-system",
+      "name": "Feed Water and Condensate Piping System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "fire-damper",
+      "name": "Fire Damper",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "fire-detection-and-alarm-system",
+      "name": "Fire Detection and Alarm System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "fire-extinguisher",
+      "name": "Fire Extinguisher",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "fire-fighting-system",
+      "name": "Fire Fighting System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "fire-wire-reel",
+      "name": "Fire Wire Reel",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "fixed-gas-detection-system",
+      "name": "Fixed Gas Detection System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "fleet-broadband-system-fbb",
+      "name": "Fleet Broadband System (FBB)",
+      "abbreviation": "FBB",
+      "aliases": [
+        "FBB"
+      ]
+    },
+    {
+      "key": "flow-meter",
+      "name": "Flow Meter",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "fresh-water-booster-pump",
+      "name": "Fresh Water Booster Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "fresh-water-cooling-piping-system",
+      "name": "Fresh Water Cooling Piping System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "fresh-water-generator-fwg",
+      "name": "Fresh Water Generator (FWG)",
+      "abbreviation": "FWG",
+      "aliases": [
+        "FWG"
+      ]
+    },
+    {
+      "key": "fresh-water-generator-ejector-pump-fwg-ejector-pump",
+      "name": "Fresh Water Generator Ejector Pump (FWG Ejector Pump)",
+      "abbreviation": "FWG Ejector Pump",
+      "aliases": [
+        "FWG Ejector Pump"
+      ]
+    },
+    {
+      "key": "fresh-water-hydrophore",
+      "name": "Fresh Water Hydrophore",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "fresh-water-hydrophore-pump",
+      "name": "Fresh Water Hydrophore Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "fuel-gas-supply-system-fgss",
+      "name": "Fuel Gas Supply System (FGSS)",
+      "abbreviation": "FGSS",
+      "aliases": [
+        "FGSS"
+      ]
+    },
+    {
+      "key": "fuel-oil-piping-system-fo-piping-system",
+      "name": "Fuel Oil Piping System (FO Piping System)",
+      "abbreviation": "FO Piping System",
+      "aliases": [
+        "FO Piping System"
+      ]
+    },
+    {
+      "key": "fuel-oil-supply-unit-fo-supply-unit",
+      "name": "Fuel Oil Supply Unit (FO Supply Unit)",
+      "abbreviation": "FO Supply Unit",
+      "aliases": [
+        "FO Supply Unit"
+      ]
+    },
+    {
+      "key": "fuel-oil-transfer-pump-fo-transfer-pump",
+      "name": "Fuel Oil Transfer Pump (FO Transfer Pump)",
+      "abbreviation": "FO Transfer Pump",
+      "aliases": [
+        "FO Transfer Pump"
+      ]
+    },
+    {
+      "key": "fuel-oil-viscometer-fo-viscometer",
+      "name": "Fuel Oil Viscometer (FO Viscometer)",
+      "abbreviation": "FO Viscometer",
+      "aliases": [
+        "FO Viscometer"
+      ]
+    },
+    {
+      "key": "galley-equipment",
+      "name": "Galley Equipment",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "garbage-compactor",
+      "name": "Garbage Compactor",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "gas-combustion-unit-gcu",
+      "name": "Gas Combustion Unit (GCU)",
+      "abbreviation": "GCU",
+      "aliases": [
+        "GCU"
+      ]
+    },
+    {
+      "key": "gas-welding-equipment",
+      "name": "Gas Welding Equipment",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "global-maritime-distress-and-safety-system-gmdss",
+      "name": "Global Maritime Distress and Safety System (GMDSS)",
+      "abbreviation": "GMDSS",
+      "aliases": [
+        "GMDSS"
+      ]
+    },
+    {
+      "key": "grease-trap",
+      "name": "Grease Trap",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "grinding-machine",
+      "name": "Grinding Machine",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "gyro-compass",
+      "name": "Gyro Compass",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "hatch-cover-system",
+      "name": "Hatch Cover System",
+      "abbreviation": "",
+      "aliases": [
+        "hatch cover hydraulic cylinder",
+        "hatch hydraulic"
+      ]
+    },
+    {
+      "key": "heavy-fuel-oil-purifier-hfo-purifier",
+      "name": "Heavy Fuel Oil Purifier (HFO Purifier)",
+      "abbreviation": "HFO Purifier",
+      "aliases": [
+        "HFO Purifier"
+      ]
+    },
+    {
+      "key": "high-frequency-and-medium-frequency-radio-hf-mf-radio",
+      "name": "High Frequency and Medium Frequency Radio (HF/MF Radio)",
+      "abbreviation": "HF/MF Radio",
+      "aliases": [
+        "HF/MF Radio"
+      ]
+    },
+    {
+      "key": "high-pressure-hydraulic-pump-room-oil-mist-detector",
+      "name": "High Pressure Hydraulic Pump Room Oil Mist Detector",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "high-temperature-fresh-water-cooler-ht-cooler",
+      "name": "High Temperature Fresh Water Cooler (HT Cooler)",
+      "abbreviation": "HT Cooler",
+      "aliases": [
+        "HT Cooler"
+      ]
+    },
+    {
+      "key": "high-temperature-fresh-water-cooling-pump-ht-pump",
+      "name": "High Temperature Fresh Water Cooling Pump (HT Pump)",
+      "abbreviation": "HT Pump",
+      "aliases": [
+        "HT Pump"
+      ]
+    },
+    {
+      "key": "hose-handling-crane",
+      "name": "Hose Handling Crane",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "hospital-call-alarm-system",
+      "name": "Hospital Call Alarm System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "hot-water-calorifier",
+      "name": "Hot Water Calorifier",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "hot-water-circulation-pump",
+      "name": "Hot Water Circulation Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "hydraulic-power-unit-hpu",
+      "name": "Hydraulic Power Unit (HPU)",
+      "abbreviation": "HPU",
+      "aliases": [
+        "HPU"
+      ]
+    },
+    {
+      "key": "impressed-current-cathodic-protection-system-iccp",
+      "name": "Impressed Current Cathodic Protection System (ICCP)",
+      "abbreviation": "ICCP",
+      "aliases": [
+        "ICCP"
+      ]
+    },
+    {
+      "key": "inert-gas-blower-ig-blower",
+      "name": "Inert Gas Blower (IG Blower)",
+      "abbreviation": "IG Blower",
+      "aliases": [
+        "IG Blower"
+      ]
+    },
+    {
+      "key": "inert-gas-deck-seal-pump-ig-deck-seal-pump",
+      "name": "Inert Gas Deck Seal Pump (IG Deck Seal Pump)",
+      "abbreviation": "IG Deck Seal Pump",
+      "aliases": [
+        "IG Deck Seal Pump"
+      ]
+    },
+    {
+      "key": "inert-gas-generator-igg",
+      "name": "Inert Gas Generator (IGG)",
+      "abbreviation": "IGG",
+      "aliases": [
+        "IGG"
+      ]
+    },
+    {
+      "key": "inert-gas-piping-system-ig-piping-system",
+      "name": "Inert Gas Piping System (IG Piping System)",
+      "abbreviation": "IG Piping System",
+      "aliases": [
+        "IG Piping System"
+      ]
+    },
+    {
+      "key": "inert-gas-scrubber-sea-water-pump-ig-scrubber-sw-pump",
+      "name": "Inert Gas Scrubber Sea Water Pump (IG Scrubber SW Pump)",
+      "abbreviation": "IG Scrubber SW Pump",
+      "aliases": [
+        "IG Scrubber SW Pump"
+      ]
+    },
+    {
+      "key": "inert-gas-system-igs",
+      "name": "Inert Gas System (IGS)",
+      "abbreviation": "IGS",
+      "aliases": [
+        "IGS"
+      ]
+    },
+    {
+      "key": "inmarsat-c-terminal",
+      "name": "Inmarsat-C Terminal",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "intermediate-shaft",
+      "name": "Intermediate Shaft",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "iridium-satellite-telephone",
+      "name": "Iridium Satellite Telephone",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "jacket-water-cooling-pump-jw-pump",
+      "name": "Jacket Water Cooling Pump (JW Pump)",
+      "abbreviation": "JW Pump",
+      "aliases": [
+        "JW Pump"
+      ]
+    },
+    {
+      "key": "lathe-machine",
+      "name": "Lathe Machine",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "laundry-equipment",
+      "name": "Laundry Equipment",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "level-gauge",
+      "name": "Level Gauge",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "level-transmitter",
+      "name": "Level Transmitter",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "lifeboat-davit",
+      "name": "Lifeboat Davit",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "lifeboat-engine",
+      "name": "Lifeboat Engine",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "life-saving-appliances-lsa",
+      "name": "Life Saving Appliances (LSA)",
+      "abbreviation": "LSA",
+      "aliases": [
+        "LSA"
+      ]
+    },
+    {
+      "key": "lighting-and-fixtures",
+      "name": "Lighting and Fixtures",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "loading-computer",
+      "name": "Loading Computer",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "long-range-identification-and-tracking-system-lrit",
+      "name": "Long Range Identification and Tracking System (LRIT)",
+      "abbreviation": "LRIT",
+      "aliases": [
+        "LRIT"
+      ]
+    },
+    {
+      "key": "low-temperature-fresh-water-cooler-lt-cooler",
+      "name": "Low Temperature Fresh Water Cooler (LT Cooler)",
+      "abbreviation": "LT Cooler",
+      "aliases": [
+        "LT Cooler"
+      ]
+    },
+    {
+      "key": "low-temperature-fresh-water-cooling-pump-lt-pump",
+      "name": "Low Temperature Fresh Water Cooling Pump (LT Pump)",
+      "abbreviation": "LT Pump",
+      "aliases": [
+        "LT Pump"
+      ]
+    },
+    {
+      "key": "lubricating-oil-purifier-lo-purifier",
+      "name": "Lubricating Oil Purifier (LO Purifier)",
+      "abbreviation": "LO Purifier",
+      "aliases": [
+        "LO Purifier"
+      ]
+    },
+    {
+      "key": "lubricating-oil-transfer-pump-lo-transfer-pump",
+      "name": "Lubricating Oil Transfer Pump (LO Transfer Pump)",
+      "abbreviation": "LO Transfer Pump",
+      "aliases": [
+        "LO Transfer Pump"
+      ]
+    },
+    {
+      "key": "magnetic-compass",
+      "name": "Magnetic Compass",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "main-engine-me",
+      "name": "Main Engine (ME)",
+      "abbreviation": "ME",
+      "aliases": [
+        "ME",
+        "main engine"
+      ]
+    },
+    {
+      "key": "main-engine-fuel-oil-duplex-filter-me-fo-duplex-filter",
+      "name": "Main Engine Fuel Oil Duplex Filter (ME FO Duplex Filter)",
+      "abbreviation": "ME FO Duplex Filter",
+      "aliases": [
+        "ME FO Duplex Filter"
+      ]
+    },
+    {
+      "key": "main-engine-hydraulic-power-supply-automatic-filter-me-hps-auto-filter",
+      "name": "Main Engine Hydraulic Power Supply Automatic Filter (ME HPS Auto Filter)",
+      "abbreviation": "ME HPS Auto Filter",
+      "aliases": [
+        "ME HPS Auto Filter"
+      ]
+    },
+    {
+      "key": "main-engine-jacket-cooling-fresh-water-pump-me-jw-pump",
+      "name": "Main Engine Jacket Cooling Fresh Water Pump (ME JW Pump)",
+      "abbreviation": "ME JW Pump",
+      "aliases": [
+        "ME JW Pump"
+      ]
+    },
+    {
+      "key": "main-engine-jacket-fresh-water-cooler-me-jw-cooler",
+      "name": "Main Engine Jacket Fresh Water Cooler (ME JW Cooler)",
+      "abbreviation": "ME JW Cooler",
+      "aliases": [
+        "ME JW Cooler"
+      ]
+    },
+    {
+      "key": "main-engine-jacket-water-heater-me-jw-heater",
+      "name": "Main Engine Jacket Water Heater (ME JW Heater)",
+      "abbreviation": "ME JW Heater",
+      "aliases": [
+        "ME JW Heater"
+      ]
+    },
+    {
+      "key": "main-engine-jacket-water-heater-pump",
+      "name": "Main Engine Jacket Water Heater Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "main-engine-lubricating-oil-automatic-filter-me-lo-auto-filter",
+      "name": "Main Engine Lubricating Oil Automatic Filter (ME LO Auto Filter)",
+      "abbreviation": "ME LO Auto Filter",
+      "aliases": [
+        "ME LO Auto Filter"
+      ]
+    },
+    {
+      "key": "main-engine-lubricating-oil-bypass-filter-me-lo-bypass-filter",
+      "name": "Main Engine Lubricating Oil Bypass Filter (ME LO Bypass Filter)",
+      "abbreviation": "ME LO Bypass Filter",
+      "aliases": [
+        "ME LO Bypass Filter"
+      ]
+    },
+    {
+      "key": "main-engine-lubricating-oil-cooler-me-lo-cooler",
+      "name": "Main Engine Lubricating Oil Cooler (ME LO Cooler)",
+      "abbreviation": "ME LO Cooler",
+      "aliases": [
+        "ME LO Cooler"
+      ]
+    },
+    {
+      "key": "main-engine-lubricating-oil-pump-me-lo-pump",
+      "name": "Main Engine Lubricating Oil Pump (ME LO Pump)",
+      "abbreviation": "ME LO Pump",
+      "aliases": [
+        "ME LO Pump"
+      ]
+    },
+    {
+      "key": "main-engine-remote-control-system-me-rcs",
+      "name": "Main Engine Remote Control System (ME RCS)",
+      "abbreviation": "ME RCS",
+      "aliases": [
+        "ME RCS"
+      ]
+    },
+    {
+      "key": "main-sea-water-pump-main-sw-pump",
+      "name": "Main Sea Water Pump (Main SW Pump)",
+      "abbreviation": "Main SW Pump",
+      "aliases": [
+        "Main SW Pump"
+      ]
+    },
+    {
+      "key": "main-switchboard-msb",
+      "name": "Main Switchboard (MSB)",
+      "abbreviation": "MSB",
+      "aliases": [
+        "MSB"
+      ]
+    },
+    {
+      "key": "marine-gas-oil-cooler-mgo-cooler",
+      "name": "Marine Gas Oil Cooler (MGO Cooler)",
+      "abbreviation": "MGO Cooler",
+      "aliases": [
+        "MGO Cooler"
+      ]
+    },
+    {
+      "key": "marine-gas-oil-transfer-pump-mgo-transfer-pump",
+      "name": "Marine Gas Oil Transfer Pump (MGO Transfer Pump)",
+      "abbreviation": "MGO Transfer Pump",
+      "aliases": [
+        "MGO Transfer Pump"
+      ]
+    },
+    {
+      "key": "marine-growth-prevention-system-mgps",
+      "name": "Marine Growth Prevention System (MGPS)",
+      "abbreviation": "MGPS",
+      "aliases": [
+        "MGPS"
+      ]
+    },
+    {
+      "key": "mooring-pedestal-roller",
+      "name": "Mooring Pedestal Roller",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "mooring-winch",
+      "name": "Mooring Winch",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "motor-control-centre-mcc",
+      "name": "Motor Control Centre (MCC)",
+      "abbreviation": "MCC",
+      "aliases": [
+        "MCC"
+      ]
+    },
+    {
+      "key": "motor-starter",
+      "name": "Motor Starter",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "moulded-case-circuit-breaker-mccb",
+      "name": "Moulded Case Circuit Breaker (MCCB)",
+      "abbreviation": "MCCB",
+      "aliases": [
+        "MCCB"
+      ]
+    },
+    {
+      "key": "navigational-lights",
+      "name": "Navigational Lights",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "navigational-telex-receiver-navtex",
+      "name": "Navigational Telex Receiver (NAVTEX)",
+      "abbreviation": "NAVTEX",
+      "aliases": [
+        "NAVTEX"
+      ]
+    },
+    {
+      "key": "nitrogen-generator",
+      "name": "Nitrogen Generator",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "oil-discharge-monitoring-equipment-odme",
+      "name": "Oil Discharge Monitoring Equipment (ODME)",
+      "abbreviation": "ODME",
+      "aliases": [
+        "ODME"
+      ]
+    },
+    {
+      "key": "oil-mist-detector-omd",
+      "name": "Oil Mist Detector (OMD)",
+      "abbreviation": "OMD",
+      "aliases": [
+        "OMD"
+      ]
+    },
+    {
+      "key": "oily-water-separator-ows",
+      "name": "Oily Water Separator (OWS)",
+      "abbreviation": "OWS",
+      "aliases": [
+        "OWS"
+      ]
+    },
+    {
+      "key": "oxygen-analyzer-o2-analyzer",
+      "name": "Oxygen Analyzer (O2 Analyzer)",
+      "abbreviation": "O2 Analyzer",
+      "aliases": [
+        "O2 Analyzer"
+      ]
+    },
+    {
+      "key": "pilot-and-embarkation-ladder",
+      "name": "Pilot and Embarkation Ladder",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "portable-cargo-measuring-system",
+      "name": "Portable Cargo Measuring System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "power-management-system-pms",
+      "name": "Power Management System (PMS)",
+      "abbreviation": "PMS",
+      "aliases": [
+        "PMS"
+      ]
+    },
+    {
+      "key": "pressure-transmitter",
+      "name": "Pressure Transmitter",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "pressure-vacuum-valve-p-v-valve",
+      "name": "Pressure Vacuum Valve (P/V Valve)",
+      "abbreviation": "P/V Valve",
+      "aliases": [
+        "P/V Valve"
+      ]
+    },
+    {
+      "key": "programmable-logic-controller-plc",
+      "name": "Programmable Logic Controller (PLC)",
+      "abbreviation": "PLC",
+      "aliases": [
+        "PLC"
+      ]
+    },
+    {
+      "key": "propeller-shaft",
+      "name": "Propeller Shaft",
+      "abbreviation": "",
+      "aliases": [
+        "propeller"
+      ]
+    },
+    {
+      "key": "provision-crane",
+      "name": "Provision Crane",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "provision-refrigeration-system",
+      "name": "Provision Refrigeration System",
+      "abbreviation": "",
+      "aliases": [
+        "refrigeration compressor",
+        "provision refrigeration plant",
+        "refrigeration system",
+        "refrigeration plant",
+        "refrigeration"
+      ]
+    },
+    {
+      "key": "public-address-system-pa-system",
+      "name": "Public Address System (PA System)",
+      "abbreviation": "PA System",
+      "aliases": [
+        "PA System"
+      ]
+    },
+    {
+      "key": "pump-room-bilge-eductor",
+      "name": "Pump Room Bilge Eductor",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "purifier-piping-system",
+      "name": "Purifier Piping System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "radar-s-band",
+      "name": "Radar (S-Band)",
+      "abbreviation": "S-Band",
+      "aliases": [
+        "S-Band"
+      ]
+    },
+    {
+      "key": "radar-x-band",
+      "name": "Radar (X-Band)",
+      "abbreviation": "X-Band",
+      "aliases": [
+        "X-Band"
+      ]
+    },
+    {
+      "key": "refrigerant-gas-leak-detection-system",
+      "name": "Refrigerant Gas Leak Detection System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "refrigerant-recovery-system",
+      "name": "Refrigerant Recovery System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "refrigerated-container-monitoring-system",
+      "name": "Refrigerated Container Monitoring System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "refrigerated-container-unit-reefer",
+      "name": "Refrigerated Container Unit (Reefer)",
+      "abbreviation": "Reefer",
+      "aliases": [
+        "Reefer"
+      ]
+    },
+    {
+      "key": "rehardening-filter",
+      "name": "Rehardening Filter",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "remote-control-system-rcs",
+      "name": "Remote Control System (RCS)",
+      "abbreviation": "RCS",
+      "aliases": [
+        "RCS"
+      ]
+    },
+    {
+      "key": "rescue-boat-davit",
+      "name": "Rescue Boat Davit",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "rescue-boat-engine",
+      "name": "Rescue Boat Engine",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "reverse-osmosis-plant-ro-plant",
+      "name": "Reverse Osmosis Plant (RO Plant)",
+      "abbreviation": "RO Plant",
+      "aliases": [
+        "RO Plant"
+      ]
+    },
+    {
+      "key": "rudder-angle-indicator",
+      "name": "Rudder Angle Indicator",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "search-and-rescue-transponder-sart",
+      "name": "Search and Rescue Transponder (SART)",
+      "abbreviation": "SART",
+      "aliases": [
+        "SART"
+      ]
+    },
+    {
+      "key": "sea-water-piping-system-sw-piping-system",
+      "name": "Sea Water Piping System (SW Piping System)",
+      "abbreviation": "SW Piping System",
+      "aliases": [
+        "SW Piping System"
+      ]
+    },
+    {
+      "key": "selective-catalytic-reduction-system-scr",
+      "name": "Selective Catalytic Reduction System (SCR)",
+      "abbreviation": "SCR",
+      "aliases": [
+        "SCR"
+      ]
+    },
+    {
+      "key": "self-contained-breathing-apparatus-scba",
+      "name": "Self-Contained Breathing Apparatus (SCBA)",
+      "abbreviation": "SCBA",
+      "aliases": [
+        "SCBA"
+      ]
+    },
+    {
+      "key": "self-unloading-system",
+      "name": "Self-Unloading System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "service-air-compressor",
+      "name": "Service Air Compressor",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "sewage-treatment-plant-stp",
+      "name": "Sewage Treatment Plant (STP)",
+      "abbreviation": "STP",
+      "aliases": [
+        "STP"
+      ]
+    },
+    {
+      "key": "shaft-earthing-device",
+      "name": "Shaft Earthing Device",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "shaft-generator",
+      "name": "Shaft Generator",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "shaft-power-meter",
+      "name": "Shaft Power Meter",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "shaft-speed-encoder",
+      "name": "Shaft Speed Encoder",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "ship-security-alert-system-ssas",
+      "name": "Ship Security Alert System (SSAS)",
+      "abbreviation": "SSAS",
+      "aliases": [
+        "SSAS"
+      ]
+    },
+    {
+      "key": "ship-shore-link-system-ssl",
+      "name": "Ship Shore Link System (SSL)",
+      "abbreviation": "SSL",
+      "aliases": [
+        "SSL"
+      ]
+    },
+    {
+      "key": "side-scuttle-and-square-window",
+      "name": "Side Scuttle and Square Window",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "signal-lamp-aldis-lamp",
+      "name": "Signal Lamp (ALDIS Lamp)",
+      "abbreviation": "ALDIS Lamp",
+      "aliases": [
+        "ALDIS Lamp"
+      ]
+    },
+    {
+      "key": "signal-light-column-and-engine-room-dead-man-alarm",
+      "name": "Signal Light Column and Engine Room Dead Man Alarm",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "sludge-pump",
+      "name": "Sludge Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "sound-powered-telephone",
+      "name": "Sound Powered Telephone",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "speed-log",
+      "name": "Speed Log",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "starting-air-compressor",
+      "name": "Starting Air Compressor",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "steam-piping-system",
+      "name": "Steam Piping System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "steering-gear",
+      "name": "Steering Gear",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "stern-thruster",
+      "name": "Stern Thruster",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "stern-tube",
+      "name": "Stern Tube",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "stern-tube-lubricating-oil-pump-stern-tube-lo-pump",
+      "name": "Stern Tube Lubricating Oil Pump (Stern Tube LO Pump)",
+      "abbreviation": "Stern Tube LO Pump",
+      "aliases": [
+        "Stern Tube LO Pump"
+      ]
+    },
+    {
+      "key": "submerged-cargo-pump",
+      "name": "Submerged Cargo Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "supply-fan",
+      "name": "Supply Fan",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "tank-cleaning-system",
+      "name": "Tank Cleaning System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "temperature-control-valve-three-way-valve",
+      "name": "Temperature Control Valve (Three Way Valve)",
+      "abbreviation": "Three Way Valve",
+      "aliases": [
+        "Three Way Valve"
+      ]
+    },
+    {
+      "key": "temperature-transmitter",
+      "name": "Temperature Transmitter",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "thermometer",
+      "name": "Thermometer",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "toilet-system",
+      "name": "Toilet System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "transformer",
+      "name": "Transformer",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "turbocharger",
+      "name": "Turbocharger",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "ultra-high-frequency-transceiver-uhf",
+      "name": "Ultra High Frequency Transceiver (UHF)",
+      "abbreviation": "UHF",
+      "aliases": [
+        "UHF"
+      ]
+    },
+    {
+      "key": "ultraviolet-sterilizer-uv-sterilizer",
+      "name": "Ultraviolet Sterilizer (UV Sterilizer)",
+      "abbreviation": "UV Sterilizer",
+      "aliases": [
+        "UV Sterilizer"
+      ]
+    },
+    {
+      "key": "uninterruptible-power-supply-ups",
+      "name": "Uninterruptible Power Supply (UPS)",
+      "abbreviation": "UPS",
+      "aliases": [
+        "UPS"
+      ]
+    },
+    {
+      "key": "vacuum-condenser-sea-water-pump",
+      "name": "Vacuum Condenser Sea Water Pump",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "valve-remote-control-system-vrcs",
+      "name": "Valve Remote Control System (VRCS)",
+      "abbreviation": "VRCS",
+      "aliases": [
+        "VRCS"
+      ]
+    },
+    {
+      "key": "vapour-recovery-system-vrs",
+      "name": "Vapour Recovery System (VRS)",
+      "abbreviation": "VRS",
+      "aliases": [
+        "VRS"
+      ]
+    },
+    {
+      "key": "variable-frequency-drive-vfd",
+      "name": "Variable Frequency Drive (VFD)",
+      "abbreviation": "VFD",
+      "aliases": [
+        "VFD"
+      ]
+    },
+    {
+      "key": "very-high-frequency-portable-radio-vhf-walkie-talkie",
+      "name": "Very High Frequency Portable Radio (VHF Walkie-Talkie)",
+      "abbreviation": "VHF Walkie-Talkie",
+      "aliases": [
+        "VHF Walkie-Talkie"
+      ]
+    },
+    {
+      "key": "very-high-frequency-radiotelephone-vhf",
+      "name": "Very High Frequency Radiotelephone (VHF)",
+      "abbreviation": "VHF",
+      "aliases": [
+        "VHF"
+      ]
+    },
+    {
+      "key": "very-small-aperture-terminal-vsat",
+      "name": "Very Small Aperture Terminal (VSAT)",
+      "abbreviation": "VSAT",
+      "aliases": [
+        "VSAT"
+      ]
+    },
+    {
+      "key": "vibration-monitoring-system",
+      "name": "Vibration Monitoring System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "voyage-data-recorder-vdr",
+      "name": "Voyage Data Recorder (VDR)",
+      "abbreviation": "VDR",
+      "aliases": [
+        "VDR"
+      ]
+    },
+    {
+      "key": "waste-incinerator",
+      "name": "Waste Incinerator",
+      "abbreviation": "",
+      "aliases": [
+        "incinerator"
+      ]
+    },
+    {
+      "key": "water-blaster",
+      "name": "Water Blaster",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "weather-facsimile-receiver-weather-fax",
+      "name": "Weather Facsimile Receiver (Weather Fax)",
+      "abbreviation": "Weather Fax",
+      "aliases": [
+        "Weather Fax"
+      ]
+    },
+    {
+      "key": "wharf-ladder",
+      "name": "Wharf Ladder",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "whistle-system",
+      "name": "Whistle System",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "window-wiper",
+      "name": "Window Wiper",
+      "abbreviation": "",
+      "aliases": []
+    },
+    {
+      "key": "working-air-desiccant-dryer",
+      "name": "Working Air Desiccant Dryer",
+      "abbreviation": "",
+      "aliases": []
+    }
+  ]
+}

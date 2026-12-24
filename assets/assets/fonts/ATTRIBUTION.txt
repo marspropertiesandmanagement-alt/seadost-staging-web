@@ -1,0 +1,4 @@
+Noto Sans, Noto Sans Arabic and Noto Sans Hebrew
+are licensed under the SIL Open Font License, Version 1.1.
+These TTF files are bundled with MARSEA for offline PhotoLog PDFs.
+They are not downloaded when the app runs.

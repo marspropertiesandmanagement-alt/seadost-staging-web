@@ -1,0 +1,22 @@
+Extracted from design_reference/internal/SEADOST_Public_Website_v3.html
+Approved public website visual reference. Embedded JPEG assets from that mockup.
+[
+  {
+    "name": "panel",
+    "file": "panel.jpg",
+    "bytes": 183390,
+    "kind": "jpeg"
+  },
+  {
+    "name": "sea",
+    "file": "sea.jpg",
+    "bytes": 236063,
+    "kind": "jpeg"
+  },
+  {
+    "name": "photos",
+    "file": "photos.jpg",
+    "bytes": 316920,
+    "kind": "jpeg"
+  }
+]
