@@ -77232,7 +77232,7 @@ $S:0}
 A.Lb.prototype={
 M(){return"_ClockSection."+this.b}}
 A.als.prototype={
-u(a){var s,r,q,p=null,o="Unverified",n=this.c,m=n.k2,l=n.gqo(),k=n.glZ(),j=A.a3(22),i=A.bR(p,p,p,B.I2,p,B.c2C,this.d,p,p,p,p,p),h=A.a3(16),g=A.dm(B.S,1)
+u(a){var s,r,q,p=null,o="Unverified",n=this.c,m=n.k2||n.z!=null,l=n.gqo(),k=n.glZ(),j=A.a3(22),i=A.bR(p,p,p,B.I2,p,B.c2C,this.d,p,p,p,p,p),h=A.a3(16),g=A.dm(B.S,1)
 if(m){s=n.dx!=null&&n.fr
 s=A.FI(l,s)}else{s=n.d.f
 s=A.FI(k,s!=null)}s=A.o(s,p,p,p,p,p,B.bPh,p,p,p)
@@ -77249,7 +77249,7 @@ q=q?B.S:B.ad
 return A.ad(new A.O(B.ng,A.bt(!1,B.X,!0,A.a3(16),A.bv(!1,A.a3(16),!0,new A.O(B.l0,A.W(A.b([A.c1(s.d,p,r,r,22),B.aV,A.i_(B.ah,A.o(s.e,r,1,r,r,r,A.bn(r,r,p,r,r,r,r,r,r,r,r,11,r,r,B.ab,r,r,!0,r,r,r,r,r,r,r,r),B.aO,r,r),B.cf)],t.p),B.w,r,B.q,B.r,0,B.y),r),r,!0,r,r,r,r,s.c,r,r,r,r,r,r,s.r,r,r,r,r,r,r,r),B.H,q,0,r,r,r,r,r,B.af),r),1)}}
 A.amJ.prototype={
 u(a){var s,r,q,p=this,o=null,n=A.L(p.f,t.l7),m=t.p,l=A.b([],m),k=p.c
-if(k.k2){s=A.a7(A.b([B.apH,new A.an(8,o,o,o),A.ad(A.o("Change Ship Time",o,o,o,o,o,A.bn(o,o,B.C,o,o,o,o,o,o,o,o,18,o,o,B.a7,o,o,!0,o,o,o,o,o,o,o,o),o,o,o),1),A.bR(o,o,o,B.aoO,o,B.c3x,new A.bnG(p,a),o,o,o,o,o)],m),B.w,o,B.q,B.r,0,o)
+if(k.k2||k.z!=null){s=A.a7(A.b([B.apH,new A.an(8,o,o,o),A.ad(A.o("Change Ship Time",o,o,o,o,o,A.bn(o,o,B.C,o,o,o,o,o,o,o,o,18,o,o,B.a7,o,o,!0,o,o,o,o,o,o,o,o),o,o,o),1),A.bR(o,o,o,B.aoO,o,B.c3x,new A.bnG(p,a),o,o,o,o,o)],m),B.w,o,B.q,B.r,0,o)
 r=A.a3(12)
 l.push(new A.lo(A.W(A.b([s,B.b1,A.br(o,A.o(k.z!=null?"Ship Time changes are synchronized with connected Vessel Hub members and applied to offline members when they reconnect. All changes are recorded in the change log.":"Personal Ship Time stays on this phone. Changing the phone clock, time zone, or daylight saving does not change it.",o,o,o,o,o,B.bOk,o,o,o),B.H,o,o,new A.b6(B.en,o,o,r,o,o,B.a8),o,o,o,o,B.Gr,o,o,1/0),B.U,A.a7(A.b([new A.yv(B.c6r,"+30\nMinutes",B.en,B.kL,new A.bnH(p),o,o),new A.yv(B.c6s,"+1\nHour",B.en,B.kL,new A.bnI(p),o,o),new A.yv(B.cb9,"\u221230\nMinutes",B.mR,B.f7,new A.bnJ(p),o,o),new A.yv(B.c7Q,"\u22121\nHour",B.mR,B.f7,new A.bnK(p),o,o),new A.yv(B.cbF,"Custom",B.en,B.C,p.e,B.hv,o)],m),B.w,o,B.q,B.r,0,o)],m),B.P,o,B.q,B.r,0,B.y),B.cdp,o))}else l.push(B.cht)
 l.push(B.U)
@@ -77400,9 +77400,9 @@ return null},
 $S:0}
 A.atS.prototype={
 u(a){var s,r,q,p,o,n,m,l,k,j=this,i=null,h=A.L(j.e,t.l7),g=t.p,f=A.b([],g),e=j.c
-if(e.k2){s=e.gqo()
+if(e.k2||e.z!=null){s=e.gqo()
 r=e.dx!=null&&e.fr
-f.push(new A.lo(A.a7(A.b([B.ald,A.o(A.FI(s,r),i,i,i,i,i,B.p3,i,i,i)],g),B.w,i,B.q,B.r,0,i),i,i))}if(e.k2)f.push(B.N)
+f.push(new A.lo(A.a7(A.b([B.ald,A.o(A.FI(s,r),i,i,i,i,i,B.p3,i,i,i)],g),B.w,i,B.q,B.r,0,i),i,i))}if(e.k2||e.z!=null)f.push(B.N)
 if(e.ay.length===0)f.push(B.bxV)
 for(s=e.ay,r=s.length,q=t.O,p=j.d,o=e.d,e=e.a,n=0;n<s.length;s.length===r||(0,A.r)(s),++n){m=s[n]
 l=A.o(m,i,i,i,i,i,B.k8,i,i,i)
@@ -77473,7 +77473,7 @@ r.push(new A.O(B.qp,A.W(j,B.bb,l,B.q,B.r,0,B.y),l))
 return A.bN(l,r,l,l,B.qk,l,!1)}}
 A.aiu.prototype={
 u(a){var s,r,q,p,o=null,n="Unverified",m="UTC unverified",l=this.c,k=l.gqo(),j=l.glZ(),i=l.id,h=l.gUW(),g=t.p,f=A.b([],g)
-if(l.k2){s=l.dx!=null&&l.fr
+if(l.k2||l.z!=null){s=l.dx!=null&&l.fr
 s=A.FI(k,s)
 r=l.dx!=null&&l.fr
 r=r?A.FJ(k,!1):n
@@ -78501,22 +78501,22 @@ u(a){var s=this,r=A.b([s.c,s.d,$.awW()],t.bA)
 r.push(s.e)
 return new A.iR(new A.aZR(s),null,new A.vG(r),null)}}
 A.aZR.prototype={
-$2(a,b){var s,r,q,p,o,n,m,l=null,k=this.a
-if(!k.d.a){s=k.e.a
-s=(s==null?!1:s)||A.ah(a,B.aR,t.w).w.a.a>=960||!k.c.k2}else s=!0
-if(s)return B.bg
-k=k.c
-r=k.gqo()
+$2(a,b){var s,r,q,p,o,n,m=null,l=this.a,k=!0
+if(!l.d.a){s=l.e.a
+if(!(s==null?!1:s))if(!(A.ah(a,B.aR,t.w).w.a.a>=960)){k=l.c
+k=!(k.k2||k.z!=null)}}if(k)return B.bg
+l=l.c
+r=l.gqo()
 q=$.awW().a>0
 p=q?B.S:B.z
 o=q?B.C:B.d6
-s=A.a3(12)
-n=A.o("SHIP TIME",l,l,l,l,l,A.bn(l,l,B.C,l,l,l,l,l,l,l,l,9,l,l,B.a7,l,l,!0,l,0.4,l,l,l,l,l,l),l,l,l)
-m=k.dx!=null&&k.fr
-m=A.o(A.FI(r,m),B.cdC,l,l,l,l,A.bn(l,l,B.C,l,l,l,l,l,l,l,l,14,l,l,B.a7,l,1.05,!0,l,l,l,l,l,l,l,l),l,l,l)
-k=k.dx!=null&&k.fr
-k=k?A.FJ(r,!0):"Unverified"
-return A.dd(!0,new A.cH(B.a3y,l,l,A.nS(new A.O(B.ajg,A.bt(!1,B.X,!0,s,new A.O(B.nh,A.W(A.b([n,m,A.o(k,B.caa,l,l,l,l,A.bn(l,l,o,l,l,l,l,l,l,l,l,9,l,l,B.aP,l,l,!0,l,l,l,l,l,l,l,l),l,l,l)],t.p),B.fa,l,B.q,B.aB,0,B.y),l),B.H,p,2,B.a2k,B.pF,l,l,l,B.af),l),!0,l),l),!1,B.a_,!0)},
+k=A.a3(12)
+s=A.o("SHIP TIME",m,m,m,m,m,A.bn(m,m,B.C,m,m,m,m,m,m,m,m,9,m,m,B.a7,m,m,!0,m,0.4,m,m,m,m,m,m),m,m,m)
+n=l.dx!=null&&l.fr
+n=A.o(A.FI(r,n),B.cdC,m,m,m,m,A.bn(m,m,B.C,m,m,m,m,m,m,m,m,14,m,m,B.a7,m,1.05,!0,m,m,m,m,m,m,m,m),m,m,m)
+l=l.dx!=null&&l.fr
+l=l?A.FJ(r,!0):"Unverified"
+return A.dd(!0,new A.cH(B.a3y,m,m,A.nS(new A.O(B.ajg,A.bt(!1,B.X,!0,k,new A.O(B.nh,A.W(A.b([s,n,A.o(l,B.caa,m,m,m,m,A.bn(m,m,o,m,m,m,m,m,m,m,m,9,m,m,B.aP,m,m,!0,m,m,m,m,m,m,m,m),m,m,m)],t.p),B.fa,m,B.q,B.aB,0,B.y),m),B.H,p,2,B.a2k,B.pF,m,m,m,B.af),m),!0,m),m),!1,B.a_,!0)},
 $S:48}
 A.a5Y.prototype={
 a4Z(a){var s=a==null?null:a.c.a,r=this.b
@@ -88579,7 +88579,7 @@ $S:341}
 A.Do.prototype={
 u(a){var s=null,r=A.a3(22),q=A.dm(B.Fj,1),p=this.c,o=p.gUW()?"UTC UNVERIFIED":"UTC",n=p.glZ(),m=p.d.f,l=t.p
 m=A.b([new A.XC(o,A.FI(n,m!=null),!1,s)],l)
-if(p.k2){o=A.a3(16)
+if(p.k2||p.z!=null){o=A.a3(16)
 n=p.gqo()
 p=p.dx!=null&&p.fr
 B.i.G(m,A.b([B.cG,A.br(s,new A.XC("SHIP TIME",A.FI(n,p),!0,s),B.H,s,s,new A.b6(B.S,s,s,o,s,s,B.a8),s,s,s,s,B.qn,s,s,s)],l))}return A.br(s,A.a7(m,B.w,s,B.q,B.aB,0,s),B.H,s,s,new A.b6(B.EF,s,q,r,s,s,B.a8),s,s,B.a2k,s,B.akO,s,s,s)}}
